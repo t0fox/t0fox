@@ -7,8 +7,7 @@
 <p align="center">Привет 👋</p>
 
 <p align="center">
-  <a href="https://github.com/t0fox/r2o">r2o</a> &nbsp; · &nbsp;
-  <a href="https://github.com/t0fox/z2kOW">z2kOW</a>
+  <a href="https://github.com/t0fox/r2o">r2o</a>
 </p>
 
 <br>
